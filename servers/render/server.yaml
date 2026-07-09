@@ -12,7 +12,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/114033652?v=4
 source:
   project: https://github.com/render-oss/render-mcp-server
-  commit: 031b723587057ab702a73d18729f6cbbd8dd972a
+  commit: ed1c46a542e8408238226aa1fd95ec8a9edf06bb
 config:
   description: Configure the connection to Render
   secrets:
